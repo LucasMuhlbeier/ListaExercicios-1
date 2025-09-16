@@ -1,0 +1,18 @@
+<div class="cardPrincipal">
+  <h2>Verificar se o valor é ímpar ou par EX7</h2>
+
+  <div style="margin-bottom: 1rem">
+    <input
+      [(ngModel)]="valor1"
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe o valor "
+      style="margin-bottom: 0.5rem"
+    />
+  </div>
+  <button class="botaoPadrao" (click)="somar ()">Verificar</button>
+
+  <div *ngIf="resultado !==null" style="margin-top: 1rem; font-weingth: bold">
+    Resultado:{{resultado}}
+  </div>
+</div>

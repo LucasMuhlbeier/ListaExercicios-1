@@ -1,0 +1,18 @@
+<div class="cardPrincipal">
+  <h2>Pesquisar codigo Produto EX8</h2>
+
+  <div style="margin-bottom: 1rem">
+    <input
+      [(ngModel)]="codigo"
+      class="inputPadrao"
+      type="text"
+      placeholder="Informe o codigo "
+      style="margin-bottom: 0.5rem"
+    />
+  </div>
+  <button class="botaoPadrao" (click)="somar ()">Pesquisar o codigo</button>
+
+  <div *ngIf="resultado !== '' " style="margin-top: 1rem; font-weingth: bold">
+    Resultado:{{resultado}}
+  </div>
+</div>

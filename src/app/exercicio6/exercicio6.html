@@ -1,0 +1,36 @@
+<div class="cardPrincipal">
+  <h2>Mostrar o menor valor ex6</h2>
+
+  <div style="margin-bottom: 1rem">
+    <input
+      [(ngModel)]="valor1"
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe um valor "
+      style="margin-bottom: 0.5rem"
+    />
+    <input
+      [(ngModel)]="valor2"
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe um valor"
+    />
+    <input
+      [(ngModel)]="valor3"
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe um valor"
+    />
+    <input
+      [(ngModel)]="valor4"
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe um valor"
+    />
+  </div>
+  <button class="botaoPadrao" (click)="somar ()">Mostrar valor menor</button>
+
+  <div *ngIf="resultado !==null" style="margin-top: 1rem; font-weingth: bold">
+    Resultado:{{resultado}}
+  </div>
+</div>
